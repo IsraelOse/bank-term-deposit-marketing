@@ -1,0 +1,13 @@
+{
+  "dataset": "UCI Bank Marketing / bank-full.csv",
+  "source_url": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+  "acquisition_method": "Existing original bank-full.csv in working directory",
+  "original_csv": "bank-full.csv",
+  "sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
+  "bytes": 4610348,
+  "n_observations": 45211,
+  "n_columns": 17,
+  "retrieved_or_checked_utc": "2026-12-04T17:24:33.605611+00:00",
+  "license": "CC BY 4.0",
+  "citation": "Moro, Rita & Cortez (2014), DOI 10.24432/C5K306"
+}

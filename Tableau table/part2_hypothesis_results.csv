@@ -1,0 +1,5 @@
+hypothesis,parameter,null_reference,estimate,p_value,method,sample_basis,p_holm,reject_h0_unadjusted,reject_h0_holm,interpretation
+H1,p(neither loan) − p(both loans),0.0,0.12154267328141719,2.883991126542852e-86,Two-sample proportions z-test (two-sided),Same data as Part 1 (exploratory),5.767982253085704e-86,True,True,Evidence against null (Holm adjusted)
+H2,p(prior success) − p(other outcome),0.0,0.5486035889366613,0.0,Two-sample proportions z-test (one-sided),Same data as Part 1 (exploratory),0.0,True,True,Evidence against null (Holm adjusted)
+H3,model accuracy − baseline accuracy,0.0,0.012495853146079816,7.782335972728946e-11,Exact paired McNemar / binomial (one-sided),Untouched holdout,7.782335972728946e-11,True,True,Evidence against null (Holm adjusted)
+H4,Lift@20%,1.0,2.669541914456284,5.693885039065773e-150,Exact hypergeometric enrichment (one-sided),Untouched holdout,1.708165511719732e-149,True,True,Evidence against null (Holm adjusted)

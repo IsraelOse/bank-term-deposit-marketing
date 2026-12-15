@@ -1,0 +1,18 @@
+# Install using: pip install -r requirements.txt
+# Python 3.10+ recommended; requires access to a MySQL 8+ server.
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scipy>=1.12,<2.0
+matplotlib>=3.9,<4.0
+statsmodels>=0.14,<1.0
+SQLAlchemy>=2.0,<3.0
+PyMySQL>=1.1,<2.0
+requests>=2.31,<3.0
+python-dotenv>=1.0,<2.0
+ipython>=8.0
+ipykernel>=6.0
+nbformat>=5.9,<6.0
+
+# Part 2 predictive modelling
+scikit-learn>=1.3,<2.0
+joblib>=1.3
